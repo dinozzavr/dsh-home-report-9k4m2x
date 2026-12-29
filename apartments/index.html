@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>T13 · Квартиры в новостройках юга Подмосковья — отдельный отчёт · выпуск 0</title>
-<meta name="description" content="Отдельный отчёт T13: квартиры в новостройках юга Подмосковья до 40 км от МКАД, бюджет до 6 млн ₽ и 6–7 млн ₽, взнос до 2 млн ₽, ипотека. Факторы выбора и первое сканирование рынка.">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>T13 · Квартиры в новостройках юга Подмосковья — отдельный отчёт · выпуск 1</title>
+<meta name="description" content="Отдельный отчёт T13: квартиры в новостройках юга Подмосковья до 40 км от МКАД, бюджет до 6 млн ₽ и 6–7 млн ₽, взнос до 2 млн ₽, ипотека. Выпуск 1 (30.12.2026): обновление, новые находки и 10 конкретных квартир с фото.">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial;color:#0f172a;background:#f4f7fb;line-height:1.45}
 a{color:#0f766e}.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
@@ -22,9 +23,27 @@ td{padding:9px 10px;border-top:1px solid #eef2f7;vertical-align:top}
 .footer{padding:28px 0 44px;color:#64748b;font-size:12.5px}
 a.btn{display:inline-block;background:#0f766e;color:#fff;border-radius:8px;padding:8px 12px;text-decoration:none;font-weight:600;font-size:13.5px}
 @media(max-width:800px){.wrap{padding:0 14px}.hero h1{font-size:28px}.hero{padding:28px 0 24px}table{display:block;overflow-x:auto}}
+.ap-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:20px 22px;margin:16px 0;box-shadow:0 4px 16px rgba(15,23,42,.04)}
+.ap-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;margin-bottom:8px}
+.ap-title{font-size:21px;margin:2px 0 0}
+.ap-price{font-size:26px;font-weight:800;color:#0f766e;white-space:nowrap;text-align:right}
+.ap-grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:22px}
+.ap-media{position:relative;background:#e2e8f0;border-radius:12px;overflow:hidden;min-height:220px}
+.ap-media img{display:none;width:100%;height:245px;object-fit:cover}
+.ap-media img.on{display:block}
+.ap-nav{position:absolute;top:50%;transform:translateY(-50%);border:0;border-radius:50%;width:32px;height:32px;background:rgba(15,23,42,.65);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.ap-prev{left:8px}.ap-next{right:8px}
+.ap-count{position:absolute;right:10px;bottom:10px;background:rgba(15,23,42,.72);color:#fff;border-radius:999px;padding:2px 8px;font-size:12px}
+.ap-feats{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 6px}
+.ap-feat{background:#ecfdf5;border:1px solid #d1fae5;color:#065f46;border-radius:999px;padding:2px 8px;font-size:12px}
+.ap-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:8px 0}
+.ap-cols ul{margin:4px 0 0;padding-left:18px;font-size:13px}
+.ap-cols li{margin-bottom:4px}
+.ap-hist{font-size:13px;color:#334155;margin:8px 0;padding:7px 10px;background:#f8fafc;border-radius:8px}
+@media(max-width:850px){.ap-head{flex-direction:column}.ap-price{text-align:left}.ap-grid{grid-template-columns:1fr}.ap-cols{grid-template-columns:1fr}.ap-media img{height:250px}}
 </style></head><body>
 <header class="hero"><div class="wrap">
-  <div class="eyebrow">T13 · отдельный трек · выпуск 0 · 19.12.2026</div>
+  <div class="eyebrow">T13 · отдельный трек · выпуск 1 · 30.12.2026</div>
   <h1>Квартиры в новостройках юга Подмосковья<br>до 40 км от МКАД</h1>
   <p class="lead">Отдельный отчёт — не смешивается с отчётом по домам T11. Ищем квартиру на стадии строительства или планировки от надёжного застройщика: крепкие региональные и федеральные компании, которые достраивают и сдают в срок, качество без премиальной «наценки за понты». Покупатель — женщина около 55 лет, переезд из Астрахани через 1–3 года, автомобиль, дети/внуки в Москве, приоритет — юг и личный комфорт.</p>
   <div class="chips">
@@ -33,22 +52,38 @@ a.btn{display:inline-block;background:#0f766e;color:#fff;border-radius:8px;paddi
     <span class="chip"><b>Порог:</b> 40 км от МКАД, юг</span>
     <span class="chip"><b>Тип:</b> квартира в новостройке, не апартаменты</span>
     <span class="chip"><b>Горизонт:</b> переезд 1–3 года</span>
+    <span class="chip"><a href="#primery" style="color:#fff">Конкретные примеры квартир ↓</a></span>
     <span class="chip"><a href="../index.html" style="color:#fff">← отчёт по домам T11</a></span>
   </div>
 </div></header>
 
-<section class="panel"><div class="wrap">
-  <h2>Первые выводы сканирования (Яндекс.Недвижимость, 19.12.2026)</h2>
+<section class="panel" id="update-20261230"><div class="wrap">
+  <h2>Обновление 30.12.2026: что изменилось после 19.12</h2>
   <div class="card">
     <ul>
-      <li><b>В бюджет до 6 млн ₽ попали только студии</b> — три проекта: «Гармония Парк» (Лыткарино, студии 23,6 м² от <b>4,8 млн ₽</b>), «Космос» (Домодедово, студии 28,9 м² от <b>5,3 млн ₽</b>) и «Оптима» (в выдаче Домодедова, студии 33,5 м² от <b>5,8 млн ₽</b>). 1-комнатные во всех трёх — от 6,4 млн ₽ и выше.</li>
-      <li><b>В полосе 6–7 млн ₽</b> появляются 1-комнатные: «Красная Горка» (Подольск, 37,1 м² от 6,9 млн ₽), «Оптима на Текстильщиков» (39,4 м² от 6,3 млн ₽), «Оптима» (39,4 м² от 6,4 млн ₽); студии — «Первый квартал» (Видное, 18,6 м² от 6,3 млн ₽) и «Сердце Лыткарино» (27 м² от 6,2 млн ₽). 2-комнатная на границе — только «Оптима» (47,3 м² от 7,0 млн ₽).</li>
-      <li><b>В Подольске, Видном и Лыткарине новые 1–2-комнатные в основном дороже 7 млн ₽</b>; «Дубровицы клаб» (7,3 млн ₽) и «Пахра Сити» (7,1 млн ₽) — чуть выше верхней границы.</li>
-      <li><b>В Климовске, Раменском, Жуковском, Московском и Троицке</b> в выдаче «новостройки до 6–7 млн ₽» на 19.12.2026 не было ни одного ЖК — рынок нового жилья там существенно дороже.</li>
-      <li><b>Важно:</b> цены «от» в каталоге — минимальные по проекту и могут относиться к конкретным (в т.ч. распроданным) лотам; перед решением нужно проверять наличие квартир, реальную цену и условия ипотеки у застройщика.</li>
+      <li><b>Заново просканированы каталоги новостроек</b> по 10 городам (до 6 и до 7 млн ₽) и выдача по 7 ЖК. Главная находка — <b>«Новая Щербинка»</b> (Подольский округ, д. Борисовка): впервые в бюджете до 6 млн ₽ появилась полноценная 1-комнатная квартира, а не только студии.</li>
+      <li><b>«Новая Щербинка»</b> — малоэтажный квартал у Щербинки: 20 домов 3–8 этажей, 1-я очередь сдана, 2-я строится, 3-я проектируется; школа, 2 детсада, амбулатория, дворы без машин. Рейтинг 4.9 (1158), застройщик «Квартал-инвестстрой». Студии 23,5 м² от <b>4,4 млн ₽</b>, 1-комн. 27,4 м² от <b>5,4 млн ₽</b>, 2-комн. 41 м² от <b>6,5 млн ₽</b>, 3-комн. 67,7 м² от 9,4 млн ₽. В конкретных объявлениях: студия 26,5 м² за 4,39 млн и 1-комн. 35,6 м² за 5,39 млн ₽ (см. примеры ниже).</li>
+      <li><b>Цены за 9 дней:</b> «Сердце Лыткарино» — студии <b>6,2 → 6,5 млн ₽</b> (+4,8%); «Дубровицы клаб» — 1-комн. 7,3 → 7,4 млн ₽; «Красная Горка» — 1-комн. 37,1 → 37,2 м² при той же цене 6,9 млн ₽. У «Космос», «Гармония Парк», «Оптима», «Оптима на Текстильщиков», «Первый квартал» цены «от» не изменились.</li>
+      <li><b>Справочный блок «рядом» пополнен:</b> «Онегин», «Новый Весенний», «Школьный», «Советская 18», «Высокий берег» — все выше 7 млн ₽ или без цен в каталоге; не кандидаты в бюджет, но полезный ориентир по рынку.</li>
+      <li><b>Отфильтровали рекламу:</b> по запросу «Щербинка» Яндекс показывает и московские ЖК; «Волковская 67» (гостинично-апартаментный формат, Люберцы) — не наш тип. В таблицах — только подходящие нам новостройки.</li>
+      <li><b>Внизу отчёта — 10 конкретных квартир</b> с фото, ценой, историей, плюсами и минусами, ссылками. Среди них: 2-комн. «Оптима» 45 м² за 5,93 млн ₽ — но это <b>перепродажа</b> в сданном доме, не от застройщика; студия «Первый квартал» в поиске — 6,34 млн ₽ со скидкой 14%, а в карточке объявления — 7,37 млн ₽ (обязательно уточнять у застройщика).</li>
     </ul>
   </div>
-  <p class="small">Источник: каталог новостроек Яндекс.Недвижимости, срез 19.12.2026: <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/" target="_blank" rel="noopener">Москва и МО</a> и городские страницы «/kupit/novostrojka/?priceMax=6000000» и «?priceMax=7000000» (Подольск, Домодедово, Климовск, Раменское, Жуковский, Видное, Лыткарино, Щербинка, Московский, Троицк).</p>
+  <p class="small">Источник: каталог новостроек и объявления Яндекс.Недвижимости, срез 30.12.2026: <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/" target="_blank" rel="noopener">Москва и МО</a> и городские страницы «/kupit/novostrojka/?priceMax=6000000» и «?priceMax=7000000».</p>
+</div></section>
+
+<section class="panel"><div class="wrap">
+  <h2>Выводы сканирования (Яндекс.Недвижимость, 30.12.2026)</h2>
+  <div class="card">
+    <ul>
+      <li><b>В бюджет до 6 млн ₽ теперь входят не только студии.</b> «Новая Щербинка»: студии 23,5 м² от 4,4 млн ₽ и 1-комн. 27,4 м² от 5,4 млн ₽; в конкретных объявлениях — студия 26,5 м² за 4,39 млн и 1-комн. 35,6 м² за 5,39 млн ₽. Кроме неё: «Гармония Парк» (студии 23,6 м² от 4,8 млн ₽), «Космос» (28,9 м² от 5,3 млн ₽) и «Оптима» (33,5 м² от 5,8 млн ₽).</li>
+      <li><b>В полосе 6–7 млн ₽:</b> 1-комн. — «Красная Горка» (37,2 м² от 6,9 млн ₽), «Оптима» (39,4 м² от 6,4 млн ₽), «Оптима на Текстильщиков» (39,4 м² от 6,3 млн ₽); студии — «Сердце Лыткарино» (27 м² от 6,5 млн ₽) и «Первый квартал» (18,6 м² от 6,3 млн ₽); 2-комн. — «Новая Щербинка» (41 м² от 6,5 млн ₽). В «Оптима» 2-комн. 47,3 м² от 7,0 млн ₽ — на самой границе.</li>
+      <li><b>В Подольске, Видном и Лыткарине</b> новые 1–2-комнатные в основном дороже 7 млн ₽; «Дубровицы клаб» (7,4 млн ₽) и «Пахра Сити» (7,1 млн ₽) — чуть выше границы. В Видном в бюджет попадает только «Первый квартал» (студии).</li>
+      <li><b>В Климовске, Раменском, Жуковском, Московском и Троицке</b> в выдаче «новостройки до 6–7 млн ₽» на 30.12.2026 не было ни одного ЖК — рынок нового жилья там существенно дороже.</li>
+      <li><b>Важно:</b> цены «от» в каталоге — минимальные по проекту и могут относиться к конкретным (в т. ч. распроданным) лотам. В конкретных объявлениях цена бывает и ниже, и выше; проверять наличие, статус продавца (застройщик или перепродажа), отделку и условия ипотеки.</li>
+    </ul>
+  </div>
+  <p class="small">Источник: каталог новостроек Яндекс.Недвижимости, срез 30.12.2026: <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/" target="_blank" rel="noopener">Москва и МО</a> и городские страницы «/kupit/novostrojka/?priceMax=6000000» и «?priceMax=7000000» (Подольск, Домодедово, Климовск, Раменское, Жуковский, Видное, Лыткарино, Щербинка, Московский, Троицк).</p>
 </div></section>
 
 <section class="panel"><div class="wrap">
@@ -60,44 +95,241 @@ a.btn{display:inline-block;background:#0f766e;color:#fff;border-radius:8px;paddi
   </table></div>
 </div></section>
 
-<section class="panel"><div class="wrap">
-  <h2>Кандидаты: до 6 млн ₽ — только студии</h2>
-  <p class="sub">Все проекты из выборки, где в бюджете есть хотя бы один формат. Цены — из карточки каталога, «от».</p>
+<section class="panel" id="kandidaty"><div class="wrap">
+  <h2>Кандидаты: до 6 млн ₽ — уже не только студии</h2>
+  <p class="sub">Все проекты из выборки, где в бюджете есть хотя бы один формат. Цены — из карточки каталога, «от». Новинка — «Новая Щербинка» с 1-комнатной от 5,4 млн ₽.</p>
   <div style="overflow-x:auto"><table>
     <thead><tr><th>Город</th><th>ЖК · застройщик</th><th>Статус · класс · рейтинг</th><th>Форматы и цены</th><th>Что важно знать</th></tr></thead>
-    <tbody><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/kosmos-3087201/" target="_blank" rel="noopener"><b>Космос</b> ↗</a><div class="small">СЗ «СКАЛА»</div></td><td>Сдан<div class="small">комфорт · рейтинг 4.4 (469)</div></td><td>Студии 28,9 м² от <b>5,3 млн ₽</b>; 1-комн. 38,2 м² от 7,4 млн ₽<div class="small">Метро/время: «Домодедовская» 34 мин</div></td><td>мкр Авиационный, 24 км от МКАД по Каширскому шоссе; 544 машино-места; строился при проектном финансировании Сбербанка.</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/optima-289903/" target="_blank" rel="noopener"><b>Оптима</b> ↗</a><div class="small">ПРЕМЬЕРА</div></td><td>Сдан<div class="small">эконом · рейтинг 3.7 (189)</div></td><td>Студии 33,5 м² от <b>5,8 млн ₽</b>; 1-комн. 39,4 м² от 6,4 млн ₽<div class="small">Метро/время: «Щербинка» 59 мин</div></td><td>в выдаче Домодедова; ориентир по метро — Щербинка; эконом-класс, рейтинг невысокий — проверить локацию и качество.</td></tr><tr><td><b>Лыткарино</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/garmoniya-park-1983654/" target="_blank" rel="noopener"><b>Гармония Парк</b> ↗</a><div class="small">ТКС Риэлти</div></td><td>Сдан<div class="small">комфорт · рейтинг 4.4 (644)</div></td><td>Студии 23,6 м² от <b>4,8 млн ₽</b><div class="small">Метро/время: «Котельники» 35 мин</div></td><td>8 км от МКАД, на берегу Москвы-реки; корпуса 1–3 сданы; в описании упоминаются сроки 2024 г. — проверить актуальность и наличие лотов.</td></tr></tbody>
+    <tbody><tr><td><b>Подольский округ</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/novaya-shcherbinka-2126987/" target="_blank" rel="noopener"><b>Новая Щербинка</b> ↗</a><div class="small">Квартал-инвестстрой</div></td><td>Строится, есть сданные<div class="small">комфорт · рейтинг 4.9 (1158)</div></td><td>Студии 23,5 м² от <b>4,4 млн ₽</b>; 1-комн. 27,4 м² от <b>5,4 млн ₽</b>; 2-комн. 41 м² от 6,5 млн ₽<div class="small">Метро/время: «Щербинка» 20 мин</div></td><td>д. Борисовка (Подольский округ), ≈10,5 км от МКАД по прямой, 10 минут до МЦД-2 «Щербинка»; 20 домов 3–8 этажей, 1-я очередь сдана, 2-я строится, 3-я проектируется; школа, 2 детсада, амбулатория; дворы без машин, паркинги; проверить наличие и реальные цены.</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/kosmos-3087201/" target="_blank" rel="noopener"><b>Космос</b> ↗</a><div class="small">СЗ «СКАЛА»</div></td><td>Сдан<div class="small">комфорт · рейтинг 4.4 (469)</div></td><td>Студии 28,9 м² от <b>5,3 млн ₽</b>; 1-комн. 38,2 м² от 7,4 млн ₽<div class="small">Метро/время: «Домодедовская» 34 мин</div></td><td>мкр Авиационный, 24 км от МКАД по Каширскому шоссе; 544 машино-места; строился при проектном финансировании Сбербанка.</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/optima-289903/" target="_blank" rel="noopener"><b>Оптима</b> ↗</a><div class="small">ПРЕМЬЕРА</div></td><td>Сдан<div class="small">эконом · рейтинг 3.7 (189)</div></td><td>Студии 33,5 м² от <b>5,8 млн ₽</b>; 1-комн. 39,4 м² от 6,4 млн ₽<div class="small">Метро/время: «Щербинка» 59 мин</div></td><td>в выдаче Домодедова; ориентир по метро — Щербинка; эконом-класс, рейтинг невысокий — проверить локацию и качество.</td></tr><tr><td><b>Лыткарино</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/garmoniya-park-1983654/" target="_blank" rel="noopener"><b>Гармония Парк</b> ↗</a><div class="small">ТКС Риэлти</div></td><td>Сдан<div class="small">комфорт · рейтинг 4.4 (644)</div></td><td>Студии 23,6 м² от <b>4,8 млн ₽</b><div class="small">Метро/время: «Котельники» 35 мин</div></td><td>8 км от МКАД, на берегу Москвы-реки; корпуса 1–3 сданы; в описании упоминаются сроки 2024 г. — проверить актуальность и наличие лотов.</td></tr></tbody>
   </table></div>
 
   <h2 style="margin-top:28px">Кандидаты: 6–7 млн ₽</h2>
   <div style="overflow-x:auto"><table>
     <thead><tr><th>Город</th><th>ЖК · застройщик</th><th>Статус · класс · рейтинг</th><th>Форматы и цены</th><th>Что важно знать</th></tr></thead>
-    <tbody><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/krasnaya-gorka-371108/" target="_blank" rel="noopener"><b>Красная Горка</b> ↗</a><div class="small">Стройпромавтоматика</div></td><td>Строится<div class="small">эконом · рейтинг 3.2 (80)</div></td><td>1-комн. 37,1 м² от <b>6,9 млн ₽</b>; 2-комн. 54,2 м² от 8,8 млн ₽<div class="small">Метро/время: «Подольск» 18 мин</div></td><td>новый 17-этажный дом в мкр Красная горка; подземный паркинг, озеленение; эконом и низкий рейтинг — проверить качество и сроки.</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/optima-289903/" target="_blank" rel="noopener"><b>Оптима</b> ↗</a><div class="small">ПРЕМЬЕРА</div></td><td>Сдан<div class="small">эконом · рейтинг 3.7 (189)</div></td><td>1-комн. 39,4 м² от <b>6,4 млн ₽</b>; 2-комн. 47,3 м² от 7,0 млн ₽<div class="small">Метро/время: «Щербинка» 59 мин</div></td><td>эконом-класс; 2-комн. 47,3 м² — на самой границе 7 млн; проверить реальную локацию (в выдаче — Домодедово, ориентир — Щербинка).</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/optima-na-tekstilshchikov-4208176/" target="_blank" rel="noopener"><b>Оптима на Текстильщиков</b> ↗</a><div class="small">ПРЕМЬЕРА</div></td><td>Строится<div class="small">комфорт · рейтинг —</div></td><td>1-комн. 39,4 м² от <b>6,3 млн ₽</b>; 2-комн. 59 м² от 9,3 млн ₽<div class="small">Метро/время: «Подольск» 38 мин</div></td><td>детские и спортивные площадки; в шаговой доступности магазины, школы, аптеки, поликлиники, остановки (из описания).</td></tr><tr><td><b>Видное</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/pervyj-kvartal-352751/" target="_blank" rel="noopener"><b>Первый квартал</b> ↗</a><div class="small">Брусника</div></td><td>Строится, есть сданные<div class="small">комфорт · рейтинг 4.8 (2164)</div></td><td>Студии 18,6 м² от <b>6,3 млн ₽</b>; 1-комн. 31,2 м² от 9,9 млн ₽<div class="small">Метро/время: «Зябликово» 35 мин</div></td><td>6 км от МКАД, рядом Ермолинский парк и река Купелинка; сильная репутация и высокий рейтинг; студия очень маленькая (18,6 м²).</td></tr><tr><td><b>Лыткарино</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/serdce-lytkarino-4123496/" target="_blank" rel="noopener"><b>Сердце Лыткарино</b> ↗</a><div class="small">СЗ «СПОРТИВНАЯ-2Б»</div></td><td>Строится<div class="small">комфорт · рейтинг 4.5 (75)</div></td><td>Студии 27 м² от <b>6,2 млн ₽</b>; 1-комн. 38,6 м² от 8,6 млн ₽<div class="small">Метро/время: «Котельники» 32 мин</div></td><td>в шаговой доступности магазины, школы, банки, аптеки, остановки; во дворе детские и спортивные площадки, безбарьерная среда.</td></tr></tbody>
+    <tbody><tr><td><b>Подольский округ</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/novaya-shcherbinka-2126987/" target="_blank" rel="noopener"><b>Новая Щербинка</b> ↗</a><div class="small">Квартал-инвестстрой</div></td><td>Строится, есть сданные<div class="small">комфорт · рейтинг 4.9 (1158)</div></td><td>Студии 23,5 м² от <b>4,4 млн ₽</b>; 1-комн. 27,4 м² от <b>5,4 млн ₽</b>; 2-комн. 41 м² от <b>6,5 млн ₽</b><div class="small">Метро/время: «Щербинка» 20 мин</div></td><td>новая крупная малоэтажная застройка у Щербинки: 20 домов 3–8 этажей, зелень и инфраструктура внутри квартала; 3 очереди (1 сдана, 2 строится, 3 проектируется). Проверить транспорт, воду/отопление и реальные лоты.</td></tr><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/krasnaya-gorka-371108/" target="_blank" rel="noopener"><b>Красная Горка</b> ↗</a><div class="small">Стройпромавтоматика</div></td><td>Строится<div class="small">эконом · рейтинг 3.2 (80)</div></td><td>1-комн. 37,2 м² от <b>6,9 млн ₽</b>; 2-комн. 54,2 м² от 8,8 млн ₽<div class="small">Метро/время: «Подольск» 18 мин</div></td><td>новый 17-этажный дом в мкр Красная горка; подземный паркинг, озеленение; эконом и низкий рейтинг — проверить качество и сроки. В каталоге снова появилась плашка «старт продаж от 3,83 млн ₽» — уточнить, к каким лотам она относится.</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/optima-289903/" target="_blank" rel="noopener"><b>Оптима</b> ↗</a><div class="small">ПРЕМЬЕРА</div></td><td>Сдан<div class="small">эконом · рейтинг 3.7 (189)</div></td><td>1-комн. 39,4 м² от <b>6,4 млн ₽</b>; 2-комн. 47,3 м² от 7,0 млн ₽<div class="small">Метро/время: «Щербинка» 59 мин</div></td><td>эконом-класс; 2-комн. 47,3 м² — на самой границе 7 млн; проверить реальную локацию (в выдаче — Домодедово, ориентир — Щербинка).</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/optima-na-tekstilshchikov-4208176/" target="_blank" rel="noopener"><b>Оптима на Текстильщиков</b> ↗</a><div class="small">ПРЕМЬЕРА</div></td><td>Строится<div class="small">комфорт · рейтинг —</div></td><td>1-комн. 39,4 м² от <b>6,3 млн ₽</b>; 2-комн. 59 м² от 9,3 млн ₽<div class="small">Метро/время: «Подольск» 38 мин</div></td><td>детские и спортивные площадки; в шаговой доступности магазины, школы, аптеки, поликлиники, остановки (из описания).</td></tr><tr><td><b>Видное</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/pervyj-kvartal-352751/" target="_blank" rel="noopener"><b>Первый квартал</b> ↗</a><div class="small">Брусника</div></td><td>Строится, есть сданные<div class="small">комфорт · рейтинг 4.8 (2164)</div></td><td>Студии 18,6 м² от <b>6,3 млн ₽</b>; 1-комн. 31,2 м² от 9,9 млн ₽<div class="small">Метро/время: «Зябликово» 35 мин</div></td><td>6 км от МКАД, рядом Ермолинский парк и река Купелинка; сильная репутация и высокий рейтинг; студия очень маленькая (18,6 м²).</td></tr><tr><td><b>Лыткарино</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/serdce-lytkarino-4123496/" target="_blank" rel="noopener"><b>Сердце Лыткарино</b> ↗</a><div class="small">СЗ «СПОРТИВНАЯ-2Б»</div></td><td>Строится<div class="small">комфорт · рейтинг 4.5 (75)</div></td><td>Студии 27 м² от <b>6,5 млн ₽</b>; 1-комн. 38,6 м² от 8,6 млн ₽; 2-комн. 44,5 м² от 9,8 млн ₽<div class="small">Метро/время: «Котельники» 32 мин</div></td><td>в шаговой доступности магазины, школы, банки, аптеки, остановки; во дворе детские и спортивные площадки, безбарьерная среда. За 9 дней студии подорожали с 6,2 до 6,5 млн ₽ (+4,8%) — проверить, не изменилась ли цена конкретных лотов.</td></tr></tbody>
   </table></div>
 
   <h2 style="margin-top:28px">Рядом с бюджетом / нет цен в каталоге</h2>
   <p class="sub">Эти ЖК не проходят в 7 млн ₽ или в карточке каталога нет цен — полезны как ориентир по качеству и как кандидаты, если бюджет немного вырастет или появится рассрочка/акция.</p>
   <div style="overflow-x:auto"><table>
     <thead><tr><th>Город</th><th>ЖК · застройщик</th><th>Статус · класс · рейтинг</th><th>Форматы и цены</th><th>Что важно знать</th></tr></thead>
-    <tbody><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/dubrovicy-klab-4208084/" target="_blank" rel="noopener"><b>Дубровицы клаб</b> ↗</a><div class="small">ГК ФСК</div></td><td>Строится<div class="small">комфорт · рейтинг 4.3 (55)</div></td><td>1-комн. 35 м² от 7,3 млн ₽<div class="small">Метро/время: «Подольск» 37 мин</div></td><td>чуть выше 7 млн; малоэтажный, дворы без машин, школа, детсад, спорткомплекс с бассейном; 23 км от МКАД; по обзору Яндекса первая очередь — конец 2027, полностью — IV кв. 2031.</td></tr><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/pahra-siti-4531505/" target="_blank" rel="noopener"><b>Пахра Сити</b> ↗</a><div class="small">ГК «Развитие»</div></td><td>Строится<div class="small">комфорт · рейтинг 2.8 (95)</div></td><td>1-комн. 43,4 м² от 7,1 млн ₽<div class="small">Метро/время: «Подольск» 23 мин</div></td><td>чуть выше 7 млн; группа домов с подземной автостоянкой, рядом инфраструктура; низкий рейтинг — проверить.</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/domodedovo-park-1770915/" target="_blank" rel="noopener"><b>Домодедово Парк</b> ↗</a><div class="small">Град Девелопмент</div></td><td>Сдан<div class="small">комфорт · рейтинг 4.5 (4154)</div></td><td>1-комн. 41,4 м² от 9,3 млн ₽<div class="small">Метро/время: «Подольск» 22 мин</div></td><td>выше бюджета; 11 км от МКАД, 200 га, на берегу Пахры, высокий рейтинг — ориентир качества.</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/galchino-78583/" target="_blank" rel="noopener"><b>Гальчино</b> ↗</a><div class="small">Квартал Гальчино</div></td><td>Строится, есть сданные<div class="small">комфорт · рейтинг 4.6 (766)</div></td><td>цены в карточке каталога не показаны<div class="small">Метро/время: —</div></td><td>д. Гальчино, бул. 60-летия СССР, мкр Барыбино; проект микрорайона, экология; уточнить наличие лотов и цены.</td></tr><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/litejnyj-2038199/" target="_blank" rel="noopener"><b>ЛИТЕЙНЫЙ</b> ↗</a><div class="small">СЗ «ЛИТЕЙНЫЙ.ЛАЙФ»</div></td><td>Сдан<div class="small">комфорт · рейтинг 4.5 (166)</div></td><td>цены в карточке каталога не показаны<div class="small">Метро/время: «Подольск» 13 мин</div></td><td>два монолитно-кирпичных здания в центре (Шепчинки); уточнить остатки квартир.</td></tr></tbody>
+    <tbody><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/dubrovicy-klab-4208084/" target="_blank" rel="noopener"><b>Дубровицы клаб</b> ↗</a><div class="small">ГК ФСК</div></td><td>Строится<div class="small">комфорт · рейтинг 4.3 (55)</div></td><td>1-комн. 35 м² от 7,4 млн ₽<div class="small">Метро/время: «Подольск» 37 мин</div></td><td>чуть выше 7 млн; малоэтажный, дворы без машин, школа, детсад, спорткомплекс с бассейном; 23 км от МКАД; по обзору Яндекса первая очередь — конец 2027, полностью — IV кв. 2031.</td></tr><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/pahra-siti-4531505/" target="_blank" rel="noopener"><b>Пахра Сити</b> ↗</a><div class="small">ГК «Развитие»</div></td><td>Строится<div class="small">комфорт · рейтинг 2.8 (95)</div></td><td>1-комн. 43,4 м² от 7,1 млн ₽<div class="small">Метро/время: «Подольск» 23 мин</div></td><td>чуть выше 7 млн; группа домов с подземной автостоянкой, рядом инфраструктура; низкий рейтинг — проверить.</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/domodedovo-park-1770915/" target="_blank" rel="noopener"><b>Домодедово Парк</b> ↗</a><div class="small">Град Девелопмент</div></td><td>Сдан<div class="small">комфорт · рейтинг 4.5 (4154)</div></td><td>1-комн. 41,4 м² от 9,3 млн ₽<div class="small">Метро/время: «Подольск» 22 мин</div></td><td>выше бюджета; 11 км от МКАД, 200 га, на берегу Пахры, высокий рейтинг — ориентир качества.</td></tr><tr><td><b>Домодедово</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/galchino-78583/" target="_blank" rel="noopener"><b>Гальчино</b> ↗</a><div class="small">Квартал Гальчино</div></td><td>Строится, есть сданные<div class="small">комфорт · рейтинг 4.6 (766)</div></td><td>цены в карточке каталога не показаны<div class="small">Метро/время: —</div></td><td>д. Гальчино, бул. 60-летия СССР, мкр Барыбино; проект микрорайона, экология; уточнить наличие лотов и цены.</td></tr><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/litejnyj-2038199/" target="_blank" rel="noopener"><b>ЛИТЕЙНЫЙ</b> ↗</a><div class="small">СЗ «ЛИТЕЙНЫЙ.ЛАЙФ»</div></td><td>Сдан<div class="small">комфорт · рейтинг 4.5 (166)</div></td><td>цены в карточке каталога не показаны<div class="small">Метро/время: «Подольск» 13 мин</div></td><td>два монолитно-кирпичных здания в центре (Шепчинки); уточнить остатки квартир.</td></tr><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/onegin-3704694/" target="_blank" rel="noopener"><b>Онегин</b> ↗</a><div class="small">ГК «Развитие»</div></td><td>Строится<div class="small">комфорт · рейтинг 4.1 (80)</div></td><td>2-комн. 66,6 м² от 11,0 млн ₽; 3-комн. 80,9 м² от 13,0 млн ₽<div class="small">Метро/время: «Подольск» 23 мин</div></td><td>новый проект в центре Подольска; рядом школа, детсады, парк им. Талалихина и музей-заповедник «Подолье»; заметно выше бюджета.</td></tr><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/novyj-vesennij-4210277/" target="_blank" rel="noopener"><b>Новый Весенний</b> ↗</a><div class="small">Джи Три Групп</div></td><td>Строится<div class="small">комфорт · рейтинг 4.3 (52)</div></td><td>3-комн. 77,8 м² от 12,4 млн ₽<div class="small">Метро/время: «Подольск» 27 мин</div></td><td>монолит-кирпич, детские и спортивные площадки; в карточке реклама «скидка 15%» — проверить условия; выше бюджета.</td></tr><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/shkolnyj-125164/" target="_blank" rel="noopener"><b>Школьный</b> ↗</a><div class="small">Стройпромавтоматика</div></td><td>Сдан<div class="small">эконом · рейтинг 2.6 (132)</div></td><td>2-комн. 60,6 м² от 8,0 млн ₽<div class="small">Метро/время: «Подольск» 22 мин</div></td><td>два 17-этажных дома; рядом магазины, сады, школы, больница, стадион, парк и набережная; очень низкий рейтинг — проверять качество.</td></tr><tr><td><b>Подольск</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/sovetskaya-18-502061/" target="_blank" rel="noopener"><b>Советская 18</b> ↗</a><div class="small">Messier Group</div></td><td>Сдан<div class="small">эконом · рейтинг 4.4 (204)</div></td><td>1-комн. 47,4 м² от 8,3 млн ₽; 2-комн. 60 м² от 10,6 млн ₽; 3-комн. 89 м² от 15,1 млн ₽<div class="small">Метро/время: «Подольск» 26 мин</div></td><td>два 17-этажных дома, 15 минут пешком до ж/д станции; рядом сады, школы, лицеи, магазины; выше бюджета.</td></tr><tr><td><b>Лыткарино</b></td><td><a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/vysokij-bereg-lytkarino-74758/" target="_blank" rel="noopener"><b>Высокий берег</b> ↗</a><div class="small">Мособлстрой-17</div></td><td>Сдан<div class="small">эконом · рейтинг 3.5 (91)</div></td><td>цены в карточке каталога не показаны<div class="small">Метро/время: «Котельники» 38 мин</div></td><td>центр Лыткарина, ул. Набережная; рядом парк и набережная Москвы-реки, по описанию — тихий обособленный комплекс; проверить остатки и цены.</td></tr></tbody>
   </table></div>
 </div></section>
 
 <section class="panel"><div class="wrap">
-  <h2>Что дальше (план первых выпусков T13)</h2>
+  <h2>Что дальше (план T13)</h2>
   <div class="card">
     <ol>
-      <li><b>Проверить шорт-лист по официальным данным:</b> по каждому ЖК — проектная декларация и разрешение (наш.дом.рф / ЕИСЖС), сроки передачи, эскроу, история сдачи корпусов, финотчётность застройщика (ГИР БО), суды и отзывы. Особое внимание — «Красная Горка» (рейтинг 3.2), «Пахра Сити» (2.8) и «Оптима» (эконом, 3.7).</li>
-      <li><b>Проверить реальные лоты и цены</b> в бюджете ≤6 и 6–7 млн ₽: позвонить/запросить прайс, уточнить наличие, отделку, паркинг, кладовые, ипотечные программы и ежемесячный платёж при взносе 2 млн ₽.</li>
-      <li><b>Транспорт и инфраструктура:</b> время по дороге до МЦД/ж-д/метро, выезды на юг (М-2, М-4, Каширское, ЮЛА), детская поликлиника/больница/скорая ≤10 км, школы/сады, магазины.</li>
-      <li><b>Экология и планы района:</b> свалки/КПО/очистные/аэропорт/промзоны; планы развязок и развития (ЮЛА, Каширское шоссе, съезд М-4 и т. д.) — с источниками и датами.</li>
-      <li><b>Карточки выбранных ЖК и квартир</b> — по одной на экран: фото, планировки, цена/м², динамика, прогноз 5 лет, риски, контакты и ссылка на первоисточник.</li>
-      <li>При необходимости — расширить выборку: больше городов/источников, вторичка (если пользователь разрешит), программы рассрочки/ипотеки; отдельно рассмотреть вариант «квартира как альтернатива дому».</li>
+      <li><b>Проверить «Новую Щербинку» в первоисточниках:</b> проектная декларация, разрешение, эскроу, сроки передачи; состав очередей; вода, канализация, отопление (газ/электричество?), тарифы; парковки, УК; транспорт до МЦД-2 и Москвы; амбулатория и школы; экология и планы района.</li>
+      <li><b>Проверить шорт-лист по официальным данным:</b> по каждому ЖК — декларация на наш.дом.рф / ЕИСЖС, история сдачи корпусов, финансы застройщика (ГИР БО), суды, отзывы. Особое внимание: «Красная Горка» (рейтинг 3.2), «Пахра Сити» (2.8), «Оптима» (эконом, 3.7), «Школьный» (2.6).</li>
+      <li><b>Запросить актуальные лоты и цены</b> у застройщиков по выбранным ЖК: наличие, площадь, этаж, отделка, паркинг/кладовая, ипотека и рассрочка, ежемесячный платёж при взносе 2 млн ₽. Особенно по «Новая Щербинка» — проверить, являются ли объявления от застройщика и действуют ли цены 4,39–5,39 млн ₽.</li>
+      <li><b>Транспорт, медицина, экология:</b> для каждого ЖК — время по дороге до МЦД/ж/д/метро, до детской поликлиники/больницы и скорой (≤10 км), школы/сады, магазины; свалки/КПО/очистные/аэропорт/промзоны; планы развязок и развития.</li>
+      <li><b>Отделить первичку от перепродаж:</b> в примерах есть лоты собственников в сданных домах (например, 2-комн. «Оптима» за 5,93 млн) — для них другая юридическая проверка. Для новостроек — ДДУ, эскроу, статус дома и срок передачи.</li>
+      <li>При необходимости — расширить выборку: больше городов/источников, вторичка (если пользователь разрешит), программы рассрочки; отдельно сравнить «квартира vs дом».</li>
     </ol>
   </div>
-  <p class="small">Первый выпуск — это каркас и результаты первого сканирования. Он будет дополняться по мере проверки данных; даты и цифры — на 19.12.2026.</p>
+  <p class="small">Выпуск 1 — обновление 30.12.2026. Карточки конкретных квартир — ниже; даты и цифры — на 30.12.2026.</p>
+</div></section>
+
+<section class="panel" id="primery"><div class="wrap">
+  <h2>Конкретные примеры квартир (30.12.2026)</h2>
+  <p class="sub">10 реальных предложений из выдачи Яндекс.Недвижимости — от самых дешёвых к дорогим, в обеих ценовых полосах. Это не рекомендация к покупке, а живые примеры: цена, площадь, этаж, история цены, плюсы и минусы, ссылка на оригинал. Наличие, актуальную цену и условия уточнять у застройщика или продавца; лоты-перепродажи отмечены в минусах.</p>
+  
+<article class="ap-card" id="ap-1">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 1</b> · ЖК «Новая Щербинка» · Подольский округ, д. Борисовка</div>
+      <h3 class="ap-title">Студия · 26,5 м² · 1 этаж из 8</h3></div>
+    <div class="ap-price">4 389 725 ₽<div class="small">165 650 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/7786389098391126339/01.jpg" alt="Фото квартиры 1, Студия, 26,5 м²" class="on"><img src="img/7786389098391126339/02.jpg" alt="Фото квартиры 1, Студия, 26,5 м²" class=""><img src="img/7786389098391126339/03.jpg" alt="Фото квартиры 1, Студия, 26,5 м²" class=""><img src="img/7786389098391126339/04.jpg" alt="Фото квартиры 1, Студия, 26,5 м²" class=""><button type="button" class="ap-nav ap-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="ap-nav ap-next" aria-label="Следующее фото">›</button><span class="ap-count">1 / 4</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/7786389098391126339/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Отделка — под ключ</span><span class="ap-feat">Застройщик Квартал-инвестстрой</span><span class="ap-feat">Дом 2025 г.</span><span class="ap-feat">Монолитное здание</span><span class="ap-feat">от 3 до 8 этажей</span><span class="ap-feat">Лифт</span><span class="ap-feat">Закрытая территория</span><span class="ap-feat">Открытая парковка</span><span class="ap-feat">Охраны или консьержа нет</span></div>
+      <p style="margin:8px 0"> Самый дешёвый вход в новостройку из найденных: студия 26,5 м² с отделкой под ключ за 4,39 млн ₽.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>4,39 млн ₽; 165 650 ₽/м² — ниже многих студий в выборке</li><li>26,5 м² — больше, чем 18,6–23,9 м² у части конкурентов; потолки 2,74 м</li><li>Отделка под ключ, закрытая территория, лифт</li></ul></div><div><b>Минусы / что проверить</b><ul><li>Студия; 1-й этаж из 8</li><li>Объявление с 2023 года, цена без изменений с сентября 2023 — проверить актуальность</li><li>Паркинг и состав отделки МОП уточнить в отделе продаж</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> 01.09.2023 — 4 018 555 ₽ → 08.09.2023 — 4 038 547 ₽ → 13.09.2023 — 4 389 725 ₽ (+9,2% к первой записи).</div>
+      <div class="small">Адрес: Московская область, городской округ Подольск, деревня Борисовка, улица Рахманинова, 18 · ≈10.5 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/novaya-shcherbinka-2126987/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/7786389098391126339/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+<article class="ap-card" id="ap-2">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 2</b> · ЖК «Гармония Парк» · Лыткарино, 6-й микрорайон, 15Д</div>
+      <h3 class="ap-title">Студия · 23,69 м² · 16 этаж из 17</h3></div>
+    <div class="ap-price">4 775 384 ₽<div class="small">201 578 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/3988237025135072110/01.jpg" alt="Фото квартиры 2, Студия, 23,69 м²" class="on"><img src="img/3988237025135072110/02.jpg" alt="Фото квартиры 2, Студия, 23,69 м²" class=""><button type="button" class="ap-nav ap-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="ap-nav ap-next" aria-label="Следующее фото">›</button><span class="ap-count">1 / 2</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/3988237025135072110/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Санузел раздельный</span><span class="ap-feat">Застройщик ТКС Риэлти</span><span class="ap-feat">Дом 2024 г.</span><span class="ap-feat">Монолитное здание</span><span class="ap-feat">17 этажей</span><span class="ap-feat">2,7 м потолки</span><span class="ap-feat">Лифт</span><span class="ap-feat">Открытая парковка</span><span class="ap-feat">Охраны или консьержа нет</span><span class="ap-feat">Закрытой территории нет</span></div>
+      <p style="margin:8px 0"> Студия 23,69 м² на 16-м этаже от застройщика через эскроу — 4,78 млн ₽; один из самых доступных лотов в Лыткарине.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>От застройщика, продажа через эскроу-счёт (из объявления)</li><li>16-й этаж из 17, потолки 2,7 м, раздельный санузел</li><li>≈6,2 км до МКАД; в описании — школы, детсады, больница, магазины рядом</li></ul></div><div><b>Минусы / что проверить</b><ul><li>Площадь 23,69 м² — компактно</li><li>Нет закрытой территории и охраны; открытая парковка</li><li>Дом 2024 года — проверить актуальность цены и наличие лота</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> цена в карточке не менялась (по данным объявления).</div>
+      <div class="small">Адрес: Лыткарино, 6-й микрорайон, 15Д · ≈6.2 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/garmoniya-park-1983654/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/3988237025135072110/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+<article class="ap-card" id="ap-3">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 3</b> · ЖК «Космос» · Домодедово, мкр Авиационный</div>
+      <h3 class="ap-title">Студия · 28,85 м² · 8 этаж из 12</h3></div>
+    <div class="ap-price">5 341 001 ₽<div class="small">185 130 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/25039606914916144/01.jpg" alt="Фото квартиры 3, Студия, 28,85 м²" class="on"><span class="ap-count">1 / 1</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/25039606914916144/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Застройщик СЗ «СКАЛА»</span><span class="ap-feat">Дом 2025 г.</span><span class="ap-feat">12 этажей</span><span class="ap-feat">Открытая парковка</span></div>
+      <p style="margin:8px 0"> Студия 28,85 м² в сданном доме комфорт-класса за 5,34 млн ₽ — понятный готовый вариант.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>Дом 2025 года (сдан), комфорт-класс, рейтинг 4.4 (469)</li><li>28,85 м² и 185 130 ₽/м² — больше и дешевле за метр, чем у многих студий</li><li>Развитая инфраструктура Авиационного; 544 машино-места (из описания ЖК)</li></ul></div><div><b>Минусы / что проверить</b><ul><li>8-й этаж из 12; открытая парковка</li><li>Цена выросла: 5 287 051 → 5 341 001 ₽ за 15 дней (+1,0%)</li><li>До метро «Домодедовская» около 34 мин на машине (каталог); проверить дорогу, шум аэропорта и транспорт</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> 27.11.2026 — 5 287 051 ₽ → 12.12.2026 — 5 341 001 ₽ (+1,0% к первой записи).</div>
+      <div class="small">Адрес: Московская область, городской округ Домодедово, аэропорт Домодедово имени М.В. Ломоносова, 7 · ≈20.5 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/kosmos-3087201/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/25039606914916144/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+<article class="ap-card" id="ap-4">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 4</b> · ЖК «Новая Щербинка» · Подольский округ, д. Борисовка</div>
+      <h3 class="ap-title">1-комнатная · 35,6 м² · 1 этаж из 8</h3></div>
+    <div class="ap-price">5 391 976 ₽<div class="small">151 460 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/7786389098391128037/01.jpg" alt="Фото квартиры 4, 1-комнатная, 35,6 м²" class="on"><img src="img/7786389098391128037/02.jpg" alt="Фото квартиры 4, 1-комнатная, 35,6 м²" class=""><img src="img/7786389098391128037/03.jpg" alt="Фото квартиры 4, 1-комнатная, 35,6 м²" class=""><img src="img/7786389098391128037/04.jpg" alt="Фото квартиры 4, 1-комнатная, 35,6 м²" class=""><button type="button" class="ap-nav ap-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="ap-nav ap-next" aria-label="Следующее фото">›</button><span class="ap-count">1 / 4</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/7786389098391128037/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Отделка — под ключ</span><span class="ap-feat">Застройщик Квартал-инвестстрой</span><span class="ap-feat">Дом 2025 г.</span><span class="ap-feat">Монолитное здание</span><span class="ap-feat">от 3 до 8 этажей</span><span class="ap-feat">Лифт</span><span class="ap-feat">Закрытая территория</span><span class="ap-feat">Открытая парковка</span><span class="ap-feat">Охраны или консьержа нет</span></div>
+      <p style="margin:8px 0"> Редкий для бюджета ≤6 млн формат: полноценная 1-комнатная 35,6 м² с отделкой под ключ, а не студия. Плюс новая малоэтажная застройка у Щербинки.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>1-комн. 35,6 м² с отделкой под ключ — 5,39 млн ₽</li><li>Потолки 3,34 м; гардеробная, просторная кухня-гостиная, панорамное остекление (из описания)</li><li>Закрытая территория, лифт, до 8 этажей; ≈10,5 км от МКАД по прямой</li></ul></div><div><b>Минусы / что проверить</b><ul><li>1-й этаж из 8 — проверить вид, шум и приватность</li><li>Объявление с 01.09.2023, цена не менялась с 08.09.2023 — проверить, продаётся ли лот</li><li>Данных о парковке и отделке мест общего пользования мало — уточнить</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> 01.09.2023 — 6 192 748 ₽ → 04.09.2023 — 5 338 576 ₽ → 08.09.2023 — 5 391 976 ₽ (−12,9% к первой записи).</div>
+      <div class="small">Адрес: Московская область, городской округ Подольск, деревня Борисовка, улица Рахманинова, 18 · ≈10.5 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/novaya-shcherbinka-2126987/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/7786389098391128037/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+<article class="ap-card" id="ap-5">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 5</b> · ЖК «Оптима» · Домодедово, мкр Востряково</div>
+      <h3 class="ap-title">Студия · 33,55 м² · 2 этаж из 17</h3></div>
+    <div class="ap-price">5 812 538 ₽<div class="small">173 250 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/5884328065143153480/01.jpg" alt="Фото квартиры 5, Студия, 33,55 м²" class="on"><img src="img/5884328065143153480/02.jpg" alt="Фото квартиры 5, Студия, 33,55 м²" class=""><img src="img/5884328065143153480/03.jpg" alt="Фото квартиры 5, Студия, 33,55 м²" class=""><img src="img/5884328065143153480/04.jpg" alt="Фото квартиры 5, Студия, 33,55 м²" class=""><button type="button" class="ap-nav ap-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="ap-nav ap-next" aria-label="Следующее фото">›</button><span class="ap-count">1 / 4</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/5884328065143153480/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Застройщик ПРЕМЬЕРА</span><span class="ap-feat">Дом 2026 г.</span><span class="ap-feat">17 этажей</span><span class="ap-feat">Лифт</span><span class="ap-feat">Открытая парковка</span><span class="ap-feat">Закрытой территории нет</span></div>
+      <p style="margin:8px 0"> Самая просторная студия в выборке: 33,55 м² за 5,81 млн ₽ (173 250 ₽/м²) в новом доме 2026 года.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>33,55 м² — заметно больше студий 18–27 м²</li><li>Дом 2026 года, лифт, открытая парковка; рядом лес, пруд и парк «Ёлочки» (из описания)</li><li>Ж/д «Востряково» — менее часа до Павелецкого (по описанию)</li></ul></div><div><b>Минусы / что проверить</b><ul><li>Эконом-класс, рейтинг 3.7 (189) — проверить качество дома и УК</li><li>Цена выросла: 5 425 035 → 5 812 538 ₽ (июнь→июль 2026, +7,1%)</li><li>2-й этаж; базовая отделка — возможность White Box уточнять</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> 22.06.2026 — 5 425 035 ₽ → 23.07.2026 — 5 812 538 ₽ (+7,1% к первой записи).</div>
+      <div class="small">Адрес: Домодедово, микрорайон Востряково, ЖК Оптима · ≈23.6 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/optima-289903/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/5884328065143153480/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+<article class="ap-card" id="ap-6">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 6</b> · ЖК «Оптима» · Домодедово, мкр Востряково</div>
+      <h3 class="ap-title">2-комнатная · 45 м² · 17 этаж из 17</h3></div>
+    <div class="ap-price">5 930 000 ₽<div class="small">131 778 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/7209995259639722120/01.jpg" alt="Фото квартиры 6, 2-комнатная, 45 м²" class="on"><span class="ap-count">1 / 1</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/7209995259639722120/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Застройщик ПРЕМЬЕРА</span><span class="ap-feat">Дом 2026 г.</span><span class="ap-feat">Кирпичное здание</span><span class="ap-feat">17 этажей</span><span class="ap-feat">Лифт</span><span class="ap-feat">Открытая парковка</span><span class="ap-feat">Закрытой территории нет</span></div>
+      <p style="margin:8px 0"> Самая низкая цена за метр среди примеров: 2-комнатная 45 м² за 5,93 млн ₽ (131 778 ₽/м²). Но это перепродажа, а не покупка у застройщика.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>2 комнаты, 45 м² (в описании 44,7 м²), кухня 11,2 м², лоджия</li><li>17-й этаж из 17, солнечная сторона (по описанию); дом сдан, собственность</li><li>Во дворе детская и спортивная площадки; рядом инфраструктура Вострякова</li></ul></div><div><b>Минусы / что проверить</b><ul><li>Вторичная продажа от собственника, не от застройщика — другая юридическая проверка</li><li>Без ремонта, совмещённый санузел; 17-й этаж — проверить лифт и жару летом</li><li>Открытая парковка, нет закрытой территории; проверить долги, прописанных и обременения</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> цена в карточке не менялась (по данным объявления).</div>
+      <div class="small">Адрес: Домодедово, микрорайон Востряково, ЖК Оптима · ≈23.7 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/optima-289903/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/7209995259639722120/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+<article class="ap-card" id="ap-7">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 7</b> · ЖК «Оптима на Текстильщиков» · Домодедово, ул. Текстильщиков, 45</div>
+      <h3 class="ap-title">1-комнатная · 39,4 м² · 1 этаж из 17</h3></div>
+    <div class="ap-price">6 323 700 ₽<div class="small">160 500 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/7163006541730584288/01.jpg" alt="Фото квартиры 7, 1-комнатная, 39,4 м²" class="on"><span class="ap-count">1 / 1</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/7163006541730584288/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Застройщик ПРЕМЬЕРА</span><span class="ap-feat">Дом 2028 г.</span><span class="ap-feat">17 этажей</span><span class="ap-feat">Открытая парковка</span></div>
+      <p style="margin:8px 0"> 1-комнатная 39,4 м² за 6,32 млн ₽ (160 500 ₽/м²) в строящемся доме комфорт-класса — нижняя граница полосы 6–7 млн.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>1-комн. 39,4 м²; 160 500 ₽/м²</li><li>Дом 2028 года, 17 этажей, лифт</li><li>В шаговой доступности магазины, школы, аптеки, поликлиники, остановки (из описания ЖК)</li></ul></div><div><b>Минусы / что проверить</b><ul><li>1-й этаж из 17</li><li>Сдача в 2028 году — проверить эскроу и график строительства</li><li>Рейтинг проекта пока не сформирован; район Текстильщиков — проверить транспорт и окружение</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> цена в карточке не менялась (по данным объявления).</div>
+      <div class="small">Адрес: Домодедово, улица Текстильщиков, 45 · ≈15.9 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/optima-na-tekstilshchikov-4208176/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/7163006541730584288/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+<article class="ap-card" id="ap-8">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 8</b> · ЖК «Сердце Лыткарино» · Лыткарино, 3-й микрорайон, квартал 3А</div>
+      <h3 class="ap-title">Студия · 27,18 м² · 16 этаж из 18</h3></div>
+    <div class="ap-price">6 514 049 ₽<div class="small">239 663 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/2428991492259446045/01.jpg" alt="Фото квартиры 8, Студия, 27,18 м²" class="on"><img src="img/2428991492259446045/02.jpg" alt="Фото квартиры 8, Студия, 27,18 м²" class=""><img src="img/2428991492259446045/03.jpg" alt="Фото квартиры 8, Студия, 27,18 м²" class=""><img src="img/2428991492259446045/04.jpg" alt="Фото квартиры 8, Студия, 27,18 м²" class=""><button type="button" class="ap-nav ap-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="ap-nav ap-next" aria-label="Следующее фото">›</button><span class="ap-count">1 / 4</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/2428991492259446045/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Застройщик СЗ «СПОРТИВНАЯ-2Б»</span><span class="ap-feat">Дом 2029 г.</span><span class="ap-feat">18 этажей</span><span class="ap-feat">Открытая парковка</span></div>
+      <p style="margin:8px 0"> Студия 27,18 м² на 16-м этаже в новом ЖК в центре Лыткарина — 6,51 млн ₽; видна динамика роста цены.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>Центр Лыткарина; в описании — закрытый двор без машин, две детские площадки, воркаут, велопарковка</li><li>До ТРЦ «Весна» около 2 минут пешком, до школы около 5 минут; лифт</li><li>Дом 2029 года; рейтинг 4.5 (75); 16-й этаж из 18</li></ul></div><div><b>Минусы / что проверить</b><ul><li>Срок передачи — 2029 год: переезд планируется через 1–3 года, долго</li><li>Цена выросла: 6 229 493 → 6 514 049 ₽ (апрель→ноябрь 2026, +4,6%)</li><li>В описании подземный паркинг, в характеристиках — открытая парковка; уточнить</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> 16.04.2026 — 6 229 493 ₽ → 15.09.2026 — 6 291 943 ₽ → 12.10.2026 — 6 417 782 ₽ → 16.11.2026 — 6 514 049 ₽ (+4,6% к первой записи).</div>
+      <div class="small">Адрес: Лыткарино, 3-й микрорайон, квартал 3А · ≈8.4 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/serdce-lytkarino-4123496/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/2428991492259446045/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+<article class="ap-card" id="ap-9">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 9</b> · ЖК «Красная Горка» · Подольск, мкр Красная Горка, Садовая ул., 14</div>
+      <h3 class="ap-title">1-комнатная · 37,2 м² · 2 этаж из 17</h3></div>
+    <div class="ap-price">6 882 000 ₽<div class="small">185 000 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/8098781909988843612/01.jpg" alt="Фото квартиры 9, 1-комнатная, 37,2 м²" class="on"><span class="ap-count">1 / 1</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/8098781909988843612/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Застройщики Стройпромавтоматика, Диском</span><span class="ap-feat">Дом 2026 г.</span><span class="ap-feat">17 этажей</span><span class="ap-feat">Открытая парковка</span></div>
+      <p style="margin:8px 0"> 1-комнатная 37,2 м² за 6,88 млн ₽ (185 000 ₽/м²) в Подольске — вариант 6–7 млн в городской черте.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>37,2 м², 2-й этаж из 17; 6,88 млн ₽</li><li>≈14,2 км до МКАД по прямой; метро/МЦД «Подольск» 18 мин (каталог)</li><li>В описании ЖК — озеленение, спортивные и детские площадки, подземный паркинг</li></ul></div><div><b>Минусы / что проверить</b><ul><li>Эконом-класс, рейтинг 3.2 (80) — проверить качество и сроки</li><li>Цена выросла: 6 696 000 → 6 882 000 ₽ (27.11→01.12.2026, +2,8%)</li><li>2-й этаж; в объявлении мало данных и фото — запросить планировку и состояние</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> 27.11.2026 — 6 696 000 ₽ → 01.12.2026 — 6 882 000 ₽ (+2,8% к первой записи).</div>
+      <div class="small">Адрес: Подольск, микрорайон Красная Горка, Садовая улица, 14 · ≈14.2 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/krasnaya-gorka-371108/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/8098781909988843612/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+<article class="ap-card" id="ap-10">
+  <div class="ap-head">
+    <div><div class="small"><b>Пример 10</b> · ЖК «Первый квартал» · Ленинский округ, д. Сапроново</div>
+      <h3 class="ap-title">Студия · 18,65 м² · 2 этаж из 17</h3></div>
+    <div class="ap-price">7 370 000 ₽<div class="small">395 174 ₽/м²</div></div>
+  </div>
+  <div class="ap-grid">
+    <div><div class="ap-media" data-ap><img src="img/5201412641978966778/01.jpg" alt="Фото квартиры 10, Студия, 18,65 м²" class="on"><img src="img/5201412641978966778/02.jpg" alt="Фото квартиры 10, Студия, 18,65 м²" class=""><img src="img/5201412641978966778/03.jpg" alt="Фото квартиры 10, Студия, 18,65 м²" class=""><img src="img/5201412641978966778/04.jpg" alt="Фото квартиры 10, Студия, 18,65 м²" class=""><button type="button" class="ap-nav ap-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="ap-nav ap-next" aria-label="Следующее фото">›</button><span class="ap-count">1 / 4</span></div>
+      <div class="small" style="margin-top:6px">Фото: <a href="https://realty.yandex.ru/offer/5201412641978966778/" target="_blank" rel="noopener">объявление на Яндекс.Недвижимости ↗</a> · данные на 30.12.2026</div></div>
+    <div>
+      <div class="ap-feats"><span class="ap-feat">Отделка — предчистовая</span><span class="ap-feat">Санузел совмещённый</span><span class="ap-feat">Застройщик Брусника</span><span class="ap-feat">Дом 2027 г.</span><span class="ap-feat">Кирпично-монолитное здание</span><span class="ap-feat">от 8 до 17 этажей</span><span class="ap-feat">Лифт</span><span class="ap-feat">Открытая парковка</span></div>
+      <p style="margin:8px 0"> Студия 18,65 м² от Брусники — самый маленький лот в выборке. В поиске показывают скидку 14% (6,34 млн), но в карточке объявления — 7,37 млн ₽; пример показывает, почему цену «со скидкой» надо проверять.</p>
+      <div class="ap-cols"><div><b>Плюсы</b><ul><li>Брусника, рейтинг 4.8 (2164); первая очередь построена и заселена (из описания)</li><li>≈5,3 км от МКАД по прямой; рядом Ермолинский парк и река Купелинка (каталог)</li><li>В поисковой выдаче — цена со скидкой 6 340 000 ₽ (339 946 ₽/м²); в карточке — 7 370 000 ₽</li></ul></div><div><b>Минусы / что проверить</b><ul><li>Площадь всего 18,65 м² — студия-«пенал»</li><li>Расхождение цен: карточка 7,37 млн против выдачи 6,34 млн — уточнить у застройщика, действует ли скидка</li><li>Дом 2027 года; предчистовая отделка; открытая парковка</li></ul></div></div>
+      <div class="ap-hist"><b>История цены по объявлению:</b> цена в карточке не менялась (по данным объявления).</div>
+      <div class="small">Адрес: деревня Сапроново, ЖК Первый Квартал · ≈5.3 км от МКАД по прямой · <a href="https://realty.yandex.ru/moskva_i_moskovskaya_oblast/kupit/novostrojka/pervyj-kvartal-352751/" target="_blank" rel="noopener">карточка ЖК на Яндексе ↗</a> · <a href="https://realty.yandex.ru/offer/5201412641978966778/" target="_blank" rel="noopener">оригинал объявления ↗</a></div>
+    </div>
+  </div>
+</article>
+  <p class="small">Цены, площади, этажи, история цены и ссылки — из карточек Яндекс.Недвижимости на 30.12.2026. Цена в поисковой выдаче может отличаться от карточки (см. пример «Первого квартала»). Перед покупкой сверить метраж, статус и цену с ДДУ/выпиской и застройщиком.</p>
 </div></section>
 
 <footer class="footer"><div class="wrap">
-  T13 · Квартиры (новостройки) · ветка D:\DSH_house · отдельный отчёт от T11 · данные Яндекс.Недвижимости на 19.12.2026 · не является индивидуальной инвестиционной рекомендацией.
+  T13 · Квартиры (новостройки) · ветка D:\DSH_house · отдельный отчёт от T11 · данные Яндекс.Недвижимости на 30.12.2026 · не является индивидуальной инвестиционной рекомендацией.
 </div></footer>
+<script>
+document.querySelectorAll('.ap-media[data-ap]').forEach(function(box){
+  var imgs=box.querySelectorAll('img'); if(imgs.length<2) return;
+  var i=0, cnt=box.querySelector('.ap-count');
+  function show(n){ i=(n+imgs.length)%imgs.length; imgs.forEach(function(im,k){ im.classList.toggle('on',k===i); }); if(cnt) cnt.textContent=(i+1)+' / '+imgs.length; }
+  var prev=box.querySelector('.ap-prev'), next=box.querySelector('.ap-next');
+  if(prev) prev.addEventListener('click',function(){show(i-1)});
+  if(next) next.addEventListener('click',function(){show(i+1)});
+});
+</script>
 </body></html>
